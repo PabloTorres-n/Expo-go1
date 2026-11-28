@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { View, Text, TouchableOpacity, ActivityIndicator, StyleSheet, SafeAreaView } from "react-native";
 
-const API_URL = "http://192.168.1.103:3000/leds"; // Fíjate que cambié la ruta a /leds (en plural)
+const API_URL = "http://192.168.1.101:3000/leds"; // Fíjate que cambié la ruta a /leds (en plural)
 
 // Definimos un tipo para nuestros LEDs para que TypeScript no se queje
 type LedsState = {
